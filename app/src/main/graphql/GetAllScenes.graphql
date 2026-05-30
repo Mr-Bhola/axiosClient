@@ -1,0 +1,14 @@
+query GetAllScenes {
+  allScenes {
+    id
+    files {
+      duration
+      basename
+    }
+    paths {
+      stream
+      screenshot
+      preview
+    }
+  }
+}

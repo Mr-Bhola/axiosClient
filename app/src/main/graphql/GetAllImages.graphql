@@ -1,0 +1,10 @@
+query GetAllImages {
+  allImages {
+    id
+    paths {
+      image
+      preview
+      thumbnail
+    }
+  }
+}

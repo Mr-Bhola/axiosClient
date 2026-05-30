@@ -1,0 +1,32 @@
+type Query {
+  allScenes: [Scene!]!
+  allImages: [Image!]!
+}
+
+type Scene {
+  id: ID!
+  files: [SceneFiles]
+  paths: ScenePaths
+}
+
+type SceneFiles {
+  duration: Float
+  basename: String
+}
+
+type ScenePaths {
+  stream: String
+  screenshot: String
+  preview: String
+}
+
+type Image {
+  id: ID!
+  paths: ImagePaths
+}
+
+type ImagePaths {
+  image: String
+  preview: String
+  thumbnail: String
+}
